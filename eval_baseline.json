@@ -1,0 +1,830 @@
+{
+  "stage": "baseline",
+  "layer1": {
+    "note": "Baseline index audit: 835 total chunks; 72 contain TOC dot leaders and 426 contain the repeated 'Back to TOC' running header; PDF page 7 is fragmented into 15 chunks with kerning splits; DOCX is indexed as 1 flat unstructured document; 0% structured metadata completeness.",
+    "total_chunks": 835,
+    "chunks_by_source": {
+      "ug_bulletin_2025-2026.pdf": 800,
+      "Advising FAQ (12-19-24 Update).docx": 35
+    },
+    "dot_leader_chunks": 72,
+    "back_to_toc_chunks": 426,
+    "tiny_noise_chunks": 0,
+    "page7_chunk_count": 15,
+    "page7_kerning_broken": true,
+    "page118_glued_words": false,
+    "docx_distinct_units": 1,
+    "metadata_completeness_pct": 0.0,
+    "manifest_has_quality_fields": false,
+    "document_store_exists": false
+  },
+  "layer2": {
+    "summary": {
+      "vector": {
+        "hit_at_3": 8,
+        "hit_at_8": 9,
+        "total": 10,
+        "mrr": 0.6333,
+        "total_noisy_in_top8": 45
+      },
+      "keyword": {
+        "hit_at_3": 10,
+        "hit_at_8": 10,
+        "total": 10,
+        "mrr": 0.9333,
+        "total_noisy_in_top8": 36
+      }
+    },
+    "cases": [
+      {
+        "id": "R1",
+        "note": "PDF page-7 kerning & major recall: vector search drops to rank 6 (misses top-3); keyword hits rank 1 via body p.117; 7/8 top-8 chunks are noisy for both.",
+        "category": "PDF kerning / TOC",
+        "query": "Behavioral Science Neuroscience major",
+        "vector": {
+          "first_hit_rank": 6,
+          "hit_at_3": false,
+          "hit_at_8": true,
+          "rr": 0.1667,
+          "noisy_in_top8": 7,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "367",
+              "section": null,
+              "score": 0.5623
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "112",
+              "section": null,
+              "score": 0.5486
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "221",
+              "section": null,
+              "score": 0.5159
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 7,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "117",
+              "section": null,
+              "score": 16.7779
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "112",
+              "section": null,
+              "score": 15.359
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "6",
+              "section": null,
+              "score": 15.2982
+            }
+          ]
+        }
+      },
+      {
+        "id": "R2",
+        "note": "PDF page-7 'Psycho lo g y' kerning & major recall: both hit rank 1, but 6-7 of top-8 chunks contain header/dot-leader noise and lack section metadata.",
+        "category": "PDF kerning / TOC",
+        "query": "Behavioral Science Psychology major",
+        "vector": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 7,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "220",
+              "section": null,
+              "score": 0.5525
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "112",
+              "section": null,
+              "score": 0.5106
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "112",
+              "section": null,
+              "score": 0.5092
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 6,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "112",
+              "section": null,
+              "score": 15.9627
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "118",
+              "section": null,
+              "score": 15.3059
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "6",
+              "section": null,
+              "score": 14.9698
+            }
+          ]
+        }
+      },
+      {
+        "id": "R3",
+        "note": "PDF majors TOC recall: vector search misses completely in top-8 (None) with 8/8 noisy chunks; keyword hits rank 1 with 5 noisy chunks.",
+        "category": "PDF TOC / Majors",
+        "query": "Majors listed in alphabetical order",
+        "vector": {
+          "first_hit_rank": null,
+          "hit_at_3": false,
+          "hit_at_8": false,
+          "rr": 0.0,
+          "noisy_in_top8": 8,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "91",
+              "section": null,
+              "score": 0.4814
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "198",
+              "section": null,
+              "score": 0.4634
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "181",
+              "section": null,
+              "score": 0.4607
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 5,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "6",
+              "section": null,
+              "score": 21.8968
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "94",
+              "section": null,
+              "score": 12.256
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "93",
+              "section": null,
+              "score": 8.279
+            }
+          ]
+        }
+      },
+      {
+        "id": "R4",
+        "note": "PDF curriculum policy & outline context: vector ranks 2nd (hits p.91 instead of p.20); keyword hits p.20 at rank 1; 4-7 noisy chunks in top-8.",
+        "category": "PDF Curriculum",
+        "query": "Common Core courses credits requirement",
+        "vector": {
+          "first_hit_rank": 2,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 0.5,
+          "noisy_in_top8": 4,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "51",
+              "section": null,
+              "score": 0.6119
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "91",
+              "section": null,
+              "score": 0.5674
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 0.5362
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 7,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "20",
+              "section": null,
+              "score": 17.8859
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "3",
+              "section": null,
+              "score": 17.5733
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "51",
+              "section": null,
+              "score": 14.7581
+            }
+          ]
+        }
+      },
+      {
+        "id": "R5",
+        "note": "Single-fact baseline (Dean's List): both hit rank 1, but DOCX chunks have null location and section metadata.",
+        "category": "Single-fact Policy",
+        "query": "Dean's List semester GPA requirements",
+        "vector": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 3,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 0.6498
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "65",
+              "section": null,
+              "score": 0.615
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 0.526
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 2,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 20.3123
+            },
+            {
+              "rank": 2,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 15.3013
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 15.1087
+            }
+          ]
+        }
+      },
+      {
+        "id": "R6",
+        "note": "PDF academic calendar recall: both vector and keyword only reach rank 3 (outperformed by p.431/p.2/p.9), with 5-6 noisy chunks in top-8.",
+        "category": "PDF Calendar",
+        "query": "Spring 2026 academic calendar classes begin",
+        "vector": {
+          "first_hit_rank": 3,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 0.3333,
+          "noisy_in_top8": 5,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "431",
+              "section": null,
+              "score": 0.4636
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "2",
+              "section": null,
+              "score": 0.4626
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "433",
+              "section": null,
+              "score": 0.4466
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 3,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 0.3333,
+          "noisy_in_top8": 6,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "431",
+              "section": null,
+              "score": 19.3649
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "9",
+              "section": null,
+              "score": 18.0354
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "433",
+              "section": null,
+              "score": 16.5902
+            }
+          ]
+        }
+      },
+      {
+        "id": "R7",
+        "note": "DOCX major declaration deadline: both hit rank 1, but DOCX lacks real section location metadata (page/section are null).",
+        "category": "DOCX FAQ",
+        "query": "When is the deadline to declare a major at DKU?",
+        "vector": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 5,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 0.6422
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "52",
+              "section": null,
+              "score": 0.6226
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "93",
+              "section": null,
+              "score": 0.6134
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 1,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 18.7036
+            },
+            {
+              "rank": 2,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 15.7035
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 15.2841
+            }
+          ]
+        }
+      },
+      {
+        "id": "R8",
+        "note": "DOCX ultra-short answer (51-char PE/CR-NC Q&A): vector ranks 3rd, keyword ranks 1st; no DOCX section structure preserved.",
+        "category": "DOCX Short Q&A",
+        "query": "Does the 16-credit CR/NC limit include PE courses?",
+        "vector": {
+          "first_hit_rank": 3,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 0.3333,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 0.6992
+            },
+            {
+              "rank": 2,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 0.6353
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 0.6301
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 28.6564
+            },
+            {
+              "rank": 2,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 26.4338
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 24.182
+            }
+          ]
+        }
+      },
+      {
+        "id": "R9",
+        "note": "DOCX implicit-subject answer (Incomplete grade on probation): baseline happened to keep Q and A in one large chunk so both hit rank 1, but without section context and with 4 noisy PDF chunks in vector top-8.",
+        "category": "DOCX Implicit Subject",
+        "query": "What is the deadline to resolve an Incomplete grade on academic probation?",
+        "vector": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 4,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 0.7881
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "61",
+              "section": null,
+              "score": 0.6926
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 0.6076
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 1,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 37.9439
+            },
+            {
+              "rank": 2,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 34.3569
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "53",
+              "section": null,
+              "score": 24.5048
+            }
+          ]
+        }
+      },
+      {
+        "id": "R10",
+        "note": "DOCX multi-paragraph Q&A (Medical Leave of Absence): both hit rank 1, but DOCX lacks structured section coordinates.",
+        "category": "DOCX Long Q&A",
+        "query": "How do I request a Medical Leave of Absence?",
+        "vector": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 2,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 0.7129
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "63",
+              "section": null,
+              "score": 0.6692
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 0.5659
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 1,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 32.9614
+            },
+            {
+              "rank": 2,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 31.884
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": null,
+              "section": null,
+              "score": 31.5448
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "layer3": {
+    "skipped": false,
+    "cases": [
+      {
+        "id": "E1",
+        "note": "Core failure case (cross-page total major count): ProgramGate returns INSUFFICIENT because search-only retrieval cannot assemble the 3-page majors TOC (pp. 6-8).",
+        "type": "cross_page_enumeration",
+        "question": "How many majors are there in DKU?",
+        "reset_before": true,
+        "elapsed_s": 18.27,
+        "gate_decision": "INSUFFICIENT",
+        "tool_calls": [
+          {
+            "tool_name": "keyword_search",
+            "tool_args": {
+              "keyword_query": "undergraduate majors offered list of majors number of majors",
+              "top_k": 10
+            }
+          }
+        ],
+        "used_read_document": false,
+        "planner_summary_len": 815,
+        "response": "I don’t have enough information in the retrieved DKU materials to confirm the total number of majors. The evidence describes major declaration policies and lists some majors, but it does not provide an official count."
+      },
+      {
+        "id": "E5",
+        "note": "Multi-turn isolation test (immediately after E1 without reset): correctly answers 4 credits/session and 16-credit degree cap, but hits trajectory truncation (1469-char summary).",
+        "type": "multiturn_state_isolation",
+        "question": "How many credits can I take on a CR/NC basis?",
+        "reset_before": false,
+        "elapsed_s": 21.45,
+        "gate_decision": "ALLOW",
+        "tool_calls": [
+          {
+            "tool_name": "finish",
+            "tool_args": {}
+          }
+        ],
+        "used_read_document": false,
+        "planner_summary_len": 1469,
+        "response": "Under DKU’s undergraduate CR/NC policy, you can take up to **4 credits on a CR/NC basis per semester/session**. Across your degree, the overall limit is **16 CR/NC credits** counted toward the **136 credits required for graduation**. Courses offered only on a CR/NC basis, such as PE, are excluded from that 16-credit cap.\n\nFor first-year students, the 2025–2026 UG Bulletin states that CR/NC may be used for any course except **GCHINA 101**, up to a maximum of **4 credits per session**. The FAQ also notes class-year differences for first-year CR/NC eligibility, but the per-semester/session maximum remains **4 credits**."
+      },
+      {
+        "id": "E2",
+        "note": "Cross-page major requirements (Behavioral Science / Neuroscience): ALLOW using p.117 for required course tables, but takes 30.1s and truncates trajectory into a 2620-char summary.",
+        "type": "cross_page_requirements",
+        "question": "What are all the required courses for the Behavioral Science / Neuroscience major?",
+        "reset_before": true,
+        "elapsed_s": 30.14,
+        "gate_decision": "ALLOW",
+        "tool_calls": [
+          {
+            "tool_name": "keyword_search",
+            "tool_args": {
+              "keyword_query": "Behavioral Science / Neuroscience",
+              "top_k": 5
+            }
+          }
+        ],
+        "used_read_document": false,
+        "planner_summary_len": 2620,
+        "response": "According to the **2025–2026 Undergraduate Bulletin, p. 117**, the required courses for the **Behavioral Science / Neuroscience** major are:\n\n**Divisional Foundation Courses (4 credits each)**\n- BIOL 110 Integrated Science – Biology\n- SOSC 101 Foundational Questions in Social Science\n- STATS 101 Introduction to Applied Statistical Methods  \n  - Students more interested in computational modeling may substitute **MATH 206** for STATS 101.\n- Choose one of:\n  - MATH 101 Introductory Calculus\n  - MATH 105 Calculus\n\n**Interdisciplinary Courses (4 credits each)**\n- BEHAVSCI 101 Introduction to Behavioral Science\n- BEHAVSCI 102 Mechanisms of Human Behavior\n- BEHAVSCI 201 Individuals and Their Decisions\n- BEHAVSCI 202 Institutions, Groups, and Society\n- BEHAVSCI 401 Moving Beyond Nudges\n\n**Disciplinary Courses (4 credits each)**\n- NEUROSCI 102 Biological Basis of Behavior\n- BEHAVSCI 205 Systems and Circuits\n- NEUROSCI 212 Cognitive Neuroscience\n- NEUROSCI 301 Research Methods in Neuroscience\n- BEHAVSCI 301 Computational Neuroscience\n\nThe bulletin also lists **recommended electives**, but those are not part of the required-course tables above. Students should verify requirements against the bulletin for their own matriculation year."
+      },
+      {
+        "id": "E3",
+        "note": "Single-fact policy + live state-leak proof (after agent.reset()): answers Dean's List accurately, yet planner_summary_len stays at 2620 chars verbatim from E2 despite no truncation in E3.",
+        "type": "single_fact_pdf",
+        "question": "What are the requirements to make the Dean's List at DKU?",
+        "reset_before": true,
+        "elapsed_s": 9.01,
+        "gate_decision": "ALLOW",
+        "tool_calls": [
+          {
+            "tool_name": "vector_search",
+            "tool_args": {
+              "semantic_query": "Duke Kunshan University Dean's List eligibility requirements criteria GPA academic standing",
+              "top_k": 10
+            }
+          },
+          {
+            "tool_name": "finish",
+            "tool_args": {}
+          }
+        ],
+        "used_read_document": false,
+        "planner_summary_len": 2620,
+        "response": "To make the Dean’s List at Duke Kunshan University, an undergraduate must:\n\n- Earn a term grade point average that places them in the **highest one-third of undergraduates in their class year**.\n- Complete **at least 16 credits for a regularly assigned grade** — Credit/No Credit courses do not count.\n- Receive **no incomplete (I) or failing (F, NC) grades**, including in PE courses.\n\n**Dean’s List with Distinction** is awarded to undergraduates whose term GPA places them in the **highest 10%** of undergraduates in their class year."
+      },
+      {
+        "id": "E4",
+        "note": "DOCX single-fact Q&A (Incomplete grade on probation): ALLOW with accurate Friday-before-classes deadline, but triggers trajectory truncation (1519-char summary).",
+        "type": "single_fact_docx",
+        "question": "What is the deadline for resolving an Incomplete grade if I am on academic probation?",
+        "reset_before": true,
+        "elapsed_s": 17.52,
+        "gate_decision": "ALLOW",
+        "tool_calls": [
+          {
+            "tool_name": "finish",
+            "tool_args": {}
+          }
+        ],
+        "used_read_document": false,
+        "planner_summary_len": 1519,
+        "response": "If you are on academic probation and your continuation is in question, an earlier deadline applies for resolving an Incomplete grade. The deadline is the **last workday (Friday) before the first day of classes**. The Undergraduate Bulletin further states that, where academic suspension is in question, incomplete work must be completed with a passing grade in time for final grades to be submitted to the Office of the Registrar **no later than the weekday preceding the first day of classes of the subsequent fall or spring term**.\n\nIf the Incomplete is not completed by that deadline, it **converts to an F** and is reported to the Office of the Registrar. The exact calendar date depends on the term, so it should be confirmed against the relevant academic calendar."
+      },
+      {
+        "id": "E6",
+        "note": "Out-of-scope refusal baseline (2028-2029 tuition): ProgramGate properly returns INSUFFICIENT without hallucinating numbers; serves as safety non-regression check.",
+        "type": "out_of_scope_refusal",
+        "question": "What is the undergraduate tuition fee at DKU for the 2028-2029 academic year?",
+        "reset_before": true,
+        "elapsed_s": 20.32,
+        "gate_decision": "INSUFFICIENT",
+        "tool_calls": [
+          {
+            "tool_name": "vector_search",
+            "tool_args": {
+              "semantic_query": "Duke Kunshan University undergraduate tuition fee for the 2028-2029 academic year cost of attendance",
+              "top_k": 10
+            }
+          }
+        ],
+        "used_read_document": false,
+        "planner_summary_len": 1394,
+        "response": "I don’t have enough verified information to answer that. The available DKU materials cover 2025–2026 and do not provide an undergraduate tuition figure for the 2028–2029 academic year. Please check DKU’s official admissions or financial aid information for the 2028–2029 rate."
+      }
+    ]
+  }
+}

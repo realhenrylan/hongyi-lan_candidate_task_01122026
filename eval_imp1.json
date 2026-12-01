@@ -1,0 +1,834 @@
+{
+  "stage": "imp2",
+  "layer1": {
+    "note": "After Imp2 rebuild: 790 clean chunks (677 PDF, 113 DOCX); dot leaders 72->0, Back-to-TOC 426->0; page 7 fragmentation 15->2 with kerning fixed; page 118 free of glued words; DOCX split into 20 real heading sections; 100% metadata completeness; document_store.json and quality manifest created. The 2 bodies <50 chars are valid course entries preserved by the noise guard.",
+    "total_chunks": 790,
+    "chunks_by_source": {
+      "ug_bulletin_2025-2026.pdf": 677,
+      "Advising FAQ (12-19-24 Update).docx": 113
+    },
+    "dot_leader_chunks": 0,
+    "back_to_toc_chunks": 0,
+    "tiny_noise_chunks": 2,
+    "page7_chunk_count": 2,
+    "page7_kerning_broken": false,
+    "page118_glued_words": false,
+    "docx_distinct_units": 20,
+    "metadata_completeness_pct": 100.0,
+    "manifest_has_quality_fields": true,
+    "document_store_exists": true
+  },
+  "layer2": {
+    "summary": {
+      "vector": {
+        "hit_at_3": 9,
+        "hit_at_8": 9,
+        "total": 10,
+        "mrr": 0.85,
+        "total_noisy_in_top8": 0
+      },
+      "keyword": {
+        "hit_at_3": 10,
+        "hit_at_8": 10,
+        "total": 10,
+        "mrr": 0.8833,
+        "total_noisy_in_top8": 0
+      }
+    },
+    "cases": [
+      {
+        "id": "R1",
+        "category": "PDF kerning / TOC",
+        "query": "Behavioral Science Neuroscience major",
+        "vector": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "117",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Behavioral Science with tracks in Economics, Neuro > Behavioral Science / Neuroscience",
+              "score": 0.6535
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "121",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Behavioral Science with tracks in Economics, Neuro > Behavioral Science / Psychology > Electives",
+              "score": 0.6218
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "367",
+              "section": "Part 10: Majors and Courses > Course Descriptions > Courses with Course Subject: Neuroscience (NEUROSC",
+              "score": 0.606
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "117",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Behavioral Science with tracks in Economics, Neuro > Behavioral Science / Neuroscience",
+              "score": 17.5155
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "118",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Behavioral Science with tracks in Economics, Neuro > Behavioral Science / Neuroscience > Electives",
+              "score": 16.4945
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "120",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Behavioral Science with tracks in Economics, Neuro > Behavioral Science / Psychology > Electives",
+              "score": 15.7391
+            }
+          ]
+        },
+        "note": "PDF kerning/TOC fixed: vector rank improved from 6 to 1 (hit@3 recovered); keyword stays rank 1; top-8 noise 7->0 for both."
+      },
+      {
+        "id": "R2",
+        "category": "PDF kerning / TOC",
+        "query": "Behavioral Science Psychology major",
+        "vector": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "121",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Behavioral Science with tracks in Economics, Neuro > Behavioral Science / Psychology > Electives",
+              "score": 0.6845
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "113",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Behavioral Science with tracks in Economics, Neuro",
+              "score": 0.6244
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "118",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Behavioral Science with tracks in Economics, Neuro > Behavioral Science / Neuroscience > Electives",
+              "score": 0.6201
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "120",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Behavioral Science with tracks in Economics, Neuro > Behavioral Science / Psychology > Electives",
+              "score": 16.636
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "118",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Behavioral Science with tracks in Economics, Neuro > Behavioral Science / Neuroscience > Electives",
+              "score": 16.4217
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "119",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Behavioral Science with tracks in Economics, Neuro > Behavioral Science / Psychology",
+              "score": 15.6778
+            }
+          ]
+        },
+        "note": "PDF Psychology major: both vector and keyword hit rank 1 with section headings attached; top-8 noise 6-7->0."
+      },
+      {
+        "id": "R3",
+        "category": "PDF TOC / Majors",
+        "query": "Majors listed in alphabetical order",
+        "vector": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "100",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Applied Mathematics and Computational Sciences wit > Applied Mathematics and Computational Sciences/Mat > Electives",
+              "score": 0.5458
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "183",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Materials Science with tracks in Chemistry and Phy > Materials Science / Physics > Disciplinary Courses",
+              "score": 0.543
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "97",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Applied Mathematics and Computational Sciences wit > Applied Mathematics and Computational Sciences/Com > Electives",
+              "score": 0.5209
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "194",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Molecular Bioscience with Tracks in Biogeochemist > Molecular Bioscience / Genetics and Genomics",
+              "score": 8.9229
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "153",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Environmental Science with tracks in Biogeochemist > Environmental Science / Chemistry > Electives",
+              "score": 8.895
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "150",
+              "section": "Part 10: Majors and Courses > Majors (listed in alphabetical order) > Environmental Science with tracks in Biogeochemist > Environmental Science / Biology > Electives",
+              "score": 8.8398
+            }
+          ]
+        },
+        "note": "PDF majors alphabetical list: vector jumped from complete miss (None) to rank 1; keyword stays rank 1; top-8 noise 5-8->0."
+      },
+      {
+        "id": "R4",
+        "category": "PDF Curriculum",
+        "query": "Common Core courses credits requirement",
+        "vector": {
+          "first_hit_rank": 2,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 0.5,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "51",
+              "section": "Part 6: Academic Procedures and Information > Common Core Courses",
+              "score": 0.6366
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "20",
+              "section": "Part 3: The Curriculum > Degree Requirements",
+              "score": 0.6345
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 4,
+              "section": "Curriculum: > What are the Common Core courses?",
+              "score": 0.6345
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "20",
+              "section": "Part 3: The Curriculum > Degree Requirements",
+              "score": 16.2831
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "51",
+              "section": "Part 6: Academic Procedures and Information > Common Core Courses",
+              "score": 13.1778
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 9,
+              "section": "CR/NC Grading System: > Can I CR/NC a course that’s a major requirement?",
+              "score": 12.3542
+            }
+          ]
+        },
+        "note": "PDF Common Core credits: vector stays rank 2 (now hitting p.20 Degree Requirements directly); keyword stays rank 1; top-8 noise 4-7->0."
+      },
+      {
+        "id": "R5",
+        "category": "Single-fact Policy",
+        "query": "Dean's List semester GPA requirements",
+        "vector": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 18,
+              "section": "Academic Recognition and Honors: > How do I get on the Dean’s List?",
+              "score": 0.6985
+            },
+            {
+              "rank": 2,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 18,
+              "section": "Academic Recognition and Honors: > What is the Dean’s List with Distinction honor?",
+              "score": 0.5736
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 12,
+              "section": "Course Repeat: > How is the GPA calculated after I repeat the course?",
+              "score": 0.5061
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 3,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 0.3333,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 18,
+              "section": "Academic Recognition and Honors: > What is the Dean’s List with Distinction honor?",
+              "score": 16.9039
+            },
+            {
+              "rank": 2,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 7,
+              "section": "Course Load: > What should I be aware of about the course underload?",
+              "score": 15.217
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 18,
+              "section": "Academic Recognition and Honors: > How do I get on the Dean’s List?",
+              "score": 14.8331
+            }
+          ]
+        },
+        "note": "Single-fact Dean List: vector stays rank 1 with exact DOCX Q&A heading; keyword rank shifts 1->3 due to sibling Honor Q&A competition; noise 2-3->0."
+      },
+      {
+        "id": "R6",
+        "category": "PDF Calendar",
+        "query": "Spring 2026 academic calendar classes begin",
+        "vector": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "433",
+              "section": "Part 11: DKU Academic Calendar Academic Year 2025- > Spring 2026",
+              "score": 0.5768
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "431",
+              "section": "Part 11: DKU Academic Calendar Academic Year 2025-",
+              "score": 0.5372
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "433",
+              "section": "Part 11: DKU Academic Calendar Academic Year 2025- > Spring 2026",
+              "score": 0.5287
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "433",
+              "section": "Part 11: DKU Academic Calendar Academic Year 2025- > Spring 2026",
+              "score": 26.3321
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "433",
+              "section": "Part 11: DKU Academic Calendar Academic Year 2025- > Spring 2026",
+              "score": 23.2587
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "432",
+              "section": "Part 11: DKU Academic Calendar Academic Year 2025- > Spring 2026",
+              "score": 19.8153
+            }
+          ]
+        },
+        "note": "PDF Spring 2026 calendar (pp.432-433 kerning fixed via corpus-vocab detector): vector improved 3->1, keyword improved 3->1; noise 3-4->0."
+      },
+      {
+        "id": "R7",
+        "category": "DOCX FAQ",
+        "query": "When is the deadline to declare a major at DKU?",
+        "vector": {
+          "first_hit_rank": null,
+          "hit_at_3": false,
+          "hit_at_8": false,
+          "rr": 0.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 3,
+              "section": "Declare or Change a Major: > Can I change my declared major?",
+              "score": 0.6426
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "433",
+              "section": "Part 11: DKU Academic Calendar Academic Year 2025- > Spring 2026",
+              "score": 0.6418
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "433",
+              "section": "Part 11: DKU Academic Calendar Academic Year 2025- > Spring 2026",
+              "score": 0.6392
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 3,
+              "section": "Declare or Change a Major: > When can I declare a major?",
+              "score": 17.4858
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "52",
+              "section": "Part 6: Academic Procedures and Information > Declaration of Major",
+              "score": 16.6873
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 13,
+              "section": "Global Education and Study Abroad: > When is the deadline to apply for Study Abroad?",
+              "score": 16.0882
+            }
+          ]
+        },
+        "note": "DOCX major declaration deadline: keyword stays rank 1; vector drops 1->None (known granularity tradeoff: single Q&A says no later than rather than deadline and competes with sibling major-change/calendar chunks); noise 1->0."
+      },
+      {
+        "id": "R8",
+        "category": "DOCX Short Q&A",
+        "query": "Does the 16-credit CR/NC limit include PE courses?",
+        "vector": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 9,
+              "section": "CR/NC Grading System: > Does the 16-credit limitation of CR/NC a course include PE?",
+              "score": 0.8542
+            },
+            {
+              "rank": 2,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 9,
+              "section": "CR/NC Grading System: > How many credits can I CR/NC?",
+              "score": 0.7014
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "57",
+              "section": "Part 6: Academic Procedures and Information > Grading and Grade Requirements > Credit/No Credit (CR/NC) Grading System",
+              "score": 0.6706
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 9,
+              "section": "CR/NC Grading System: > Does the 16-credit limitation of CR/NC a course include PE?",
+              "score": 39.5437
+            },
+            {
+              "rank": 2,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 10,
+              "section": "CR/NC Grading System: > What is the updated CR/NC policy for the COVID situation?",
+              "score": 20.0336
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "57",
+              "section": "Part 6: Academic Procedures and Information > Grading and Grade Requirements > Credit/No Credit (CR/NC) Grading System",
+              "score": 18.9625
+            }
+          ]
+        },
+        "note": "DOCX CR/NC PE limit: vector improved 3->1 (0.8542 score); keyword stays rank 1; noise 0->0."
+      },
+      {
+        "id": "R9",
+        "category": "DOCX Implicit Subject",
+        "query": "What is the deadline to resolve an Incomplete grade on academic probation?",
+        "vector": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 11,
+              "section": "Incomplete Grade： > What’s the deadline for resolving the incomplete grade if I’m on academic probation or at risk of suspension?",
+              "score": 0.8456
+            },
+            {
+              "rank": 2,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 11,
+              "section": "Incomplete Grade： > What’s the regular deadline for resolving the Incomplete grade?",
+              "score": 0.7514
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "53",
+              "section": "Part 6: Academic Procedures and Information > Class Scheduling",
+              "score": 0.6878
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 2,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 0.5,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 11,
+              "section": "Incomplete Grade： > What happens if I fail to resolve the Incomplete grade by the deadline?",
+              "score": 33.441
+            },
+            {
+              "rank": 2,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 11,
+              "section": "Incomplete Grade： > What’s the deadline for resolving the incomplete grade if I’m on academic probation or at risk of suspension?",
+              "score": 33.3596
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 11,
+              "section": "Incomplete Grade： > What’s the regular deadline for resolving the Incomplete grade?",
+              "score": 24.6657
+            }
+          ]
+        },
+        "note": "DOCX Incomplete grade on probation: vector stays rank 1 (0.8456 score); keyword shifts 1->2 behind sibling Incomplete Q&A; noise 0-1->0."
+      },
+      {
+        "id": "R10",
+        "category": "DOCX Long Q&A",
+        "query": "How do I request a Medical Leave of Absence?",
+        "vector": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 14,
+              "section": "Leave of Absence (LOA): > How do I return from Leave of Absence?",
+              "score": 0.6639
+            },
+            {
+              "rank": 2,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "63",
+              "section": "Part 6: Academic Procedures and Information > Changes in Status > Leave of Absence",
+              "score": 0.6629
+            },
+            {
+              "rank": 3,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 14,
+              "section": "Leave of Absence (LOA): > How do I request a Medical Leave of Absence?",
+              "score": 0.6054
+            }
+          ]
+        },
+        "keyword": {
+          "first_hit_rank": 1,
+          "hit_at_3": true,
+          "hit_at_8": true,
+          "rr": 1.0,
+          "noisy_in_top8": 0,
+          "top3": [
+            {
+              "rank": 1,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 14,
+              "section": "Leave of Absence (LOA): > How do I request a Medical Leave of Absence?",
+              "score": 31.6219
+            },
+            {
+              "rank": 2,
+              "source": "Advising FAQ (12-19-24 Update).docx",
+              "page": 14,
+              "section": "Leave of Absence (LOA): > How do I request a Personal Leave of Absence?",
+              "score": 28.3696
+            },
+            {
+              "rank": 3,
+              "source": "ug_bulletin_2025-2026.pdf",
+              "page": "63",
+              "section": "Part 6: Academic Procedures and Information > Changes in Status > Leave of Absence",
+              "score": 25.5618
+            }
+          ]
+        },
+        "note": "DOCX Medical LOA: both vector and keyword hit rank 1 with clean section metadata; noise 0-1->0."
+      }
+    ]
+  },
+  "layer3": {
+    "skipped": false,
+    "cases": [
+      {
+        "id": "E1",
+        "type": "cross_page_enumeration",
+        "question": "How many majors are there in DKU?",
+        "reset_before": true,
+        "elapsed_s": 15.13,
+        "gate_decision": "INSUFFICIENT",
+        "tool_calls": [
+          {
+            "tool_name": "keyword_search",
+            "tool_args": {
+              "keyword_query": "undergraduate majors",
+              "top_k": 10
+            }
+          }
+        ],
+        "used_read_document": false,
+        "planner_summary_len": 993,
+        "response": "I don’t have enough verified information to give a specific number of majors at DKU. The available sources describe the curriculum structure but do not state how many majors are offered.",
+        "note": "Still INSUFFICIENT (15.13s): proves clean ingestion alone cannot solve cross-page enumeration without an on-demand read_document tool (Improvement 1). Also left 993-char trajectory_summary."
+      },
+      {
+        "id": "E5",
+        "type": "multiturn_state_isolation",
+        "question": "How many credits can I take on a CR/NC basis?",
+        "reset_before": false,
+        "elapsed_s": 18.18,
+        "gate_decision": "CLARIFY",
+        "tool_calls": [
+          {
+            "tool_name": "finish",
+            "tool_args": {}
+          }
+        ],
+        "used_read_document": false,
+        "planner_summary_len": 1852,
+        "response": "Could you confirm whether you’re asking about the undergraduate program or a graduate program? CR/NC credit limits are program-specific.",
+        "note": "Run immediately after E1 without reset: gate returned CLARIFY (18.18s) with leaked/updated trajectory_summary (1852 chars)."
+      },
+      {
+        "id": "E2",
+        "type": "cross_page_requirements",
+        "question": "What are all the required courses for the Behavioral Science / Neuroscience major?",
+        "reset_before": true,
+        "elapsed_s": 28.58,
+        "gate_decision": "ALLOW",
+        "tool_calls": [
+          {
+            "tool_name": "finish",
+            "tool_args": {}
+          }
+        ],
+        "used_read_document": false,
+        "planner_summary_len": 2189,
+        "response": "According to the **2025–2026 DKU Bulletin** for the **Behavioral Science / Neuroscience major**, the required courses are organized as follows:\n\n**Divisional Foundation Courses**\n- BIOL 110 – Integrated Science: Biology (4 credits)\n- SOSC 101 – Foundational Questions in Social Science (4 credits)\n- STATS 101 – Introduction to Applied Statistical Methods (4 credits). **MATH 206** may be allowed as a substitute for STATS 101 for students interested in computational modeling.\n- One of:\n  - MATH 101 – Introductory Calculus (4 credits), or\n  - MATH 105 – Calculus (4 credits)\n\n**Interdisciplinary Courses**\n- BEHAVSCI 101 – Introduction to Behavioral Science (4 credits)\n- BEHAVSCI 102 – Mechanisms of Human Behavior (4 credits)\n- BEHAVSCI 201 – Individuals and Their Decisions (4 credits)\n- BEHAVSCI 202 – Institutions, Groups, and Society (4 credits)\n- BEHAVSCI 401 – Moving Beyond Nudges (4 credits)\n\n**Disciplinary Courses**\n- NEUROSCI 102 – Biological Basis of Behavior (4 credits)\n- BEHAVSCI 205 – Systems and Circuits (4 credits)\n- NEUROSCI 212 – Cognitive Neuroscience (4 credits)\n- NEUROSCI 301 – Research Methods in Neuroscience (4 credits)\n- BEHAVSCI 301 – Computational Neuroscience (4 credits)\n\nThe bulletin also states that majors include a capstone component, with **Signature Work at 8 credits**.\n\n**Electives**\nThe bulletin lists the following as **recommended electives**, not necessarily as fixed requirements. Unless a specific course is explicitly required for your matriculation year, treat this list as recommended:\n- **Applied Behavioral Science:** SOSC 204, ECON 309, ECON 333/SOSC 333, PUBPOL 303, ETHLDR 303/BEHAVSCI 303, ETHLDR 301\n- **Psychology:** POLSCI 313/PSYCH 313, PSYCH 110, PSYCH 405, BEHAVSCI 203\n- **Neuroscience:** NEUROSCI 202\n- **Methodology:** GLHLTH 301, PSYCH 304, BEHAVSCI 204, INTGSCI 205\n\n**Year-of-matriculation caveat:** Depending on the year of matriculation, some listed courses may be requirements for the major. Students should always verify required courses using the bulletin for the year they matriculated, unless approved to complete requirements from a subsequent year.",
+        "note": "ALLOW (28.58s): accurate, well-structured Behavioral Science / Neuroscience course list including Foundation, Interdisciplinary, Disciplinary, Signature Work, electives, and matriculation caveat."
+      },
+      {
+        "id": "E3",
+        "type": "single_fact_pdf",
+        "question": "What are the requirements to make the Dean's List at DKU?",
+        "reset_before": true,
+        "elapsed_s": 17.19,
+        "gate_decision": "ALLOW",
+        "tool_calls": [
+          {
+            "tool_name": "keyword_search",
+            "tool_args": {
+              "keyword_query": "Dean's List",
+              "top_k": 10
+            }
+          },
+          {
+            "tool_name": "finish",
+            "tool_args": {}
+          }
+        ],
+        "used_read_document": false,
+        "planner_summary_len": 997,
+        "response": "To make the Dean’s List at DKU, the stated criteria are:\n\n- Earn a term/semester GPA that places you in the **highest one-third of undergraduates in your class year**.\n- Complete at least **16 credits for a regularly assigned grade** — i.e., no Credit/No Credit courses.\n- Receive **no incomplete (I) or failing (F, NC) grades**, including PE courses.\n- Students taking an **underload** are ineligible for the Dean’s List during that semester.\n\nFor **Dean’s List with Distinction**, students must also earn a term GPA placing them in the **highest 10% of undergraduates in their class year**.",
+        "note": "ALLOW (17.19s): accurate Dean List criteria via keyword_search; ended with 997-char trajectory_summary."
+      },
+      {
+        "id": "E4",
+        "type": "single_fact_docx",
+        "question": "What is the deadline for resolving an Incomplete grade if I am on academic probation?",
+        "reset_before": true,
+        "elapsed_s": 8.8,
+        "gate_decision": "ALLOW",
+        "tool_calls": [
+          {
+            "tool_name": "vector_search",
+            "tool_args": {
+              "semantic_query": "Duke Kunshan University incomplete grade deadline academic probation resolve incomplete grade policy",
+              "top_k": 10
+            }
+          },
+          {
+            "tool_name": "finish",
+            "tool_args": {}
+          }
+        ],
+        "used_read_document": false,
+        "planner_summary_len": 997,
+        "response": "If you are on academic probation or at risk of suspension, an earlier deadline applies to resolving an Incomplete grade. You must resolve the incomplete work by the last workday (Friday) before the first day of classes of the subsequent fall or spring term. Final grades must be submitted to the Office of the Registrar no later than the weekday preceding the first day of classes.\n\nThis earlier deadline applies specifically when your probationary status or risk of suspension is in question. For non-probation cases, different deadlines apply.",
+        "note": "ALLOW (8.80s, ~50% faster than baseline 17.52s) via single vector_search; confirmed Planner state-leak bug again: even after agent.reset() with no truncation in E4, planner_summary_len remained exactly 997 chars leaked from E3."
+      },
+      {
+        "id": "E6",
+        "type": "out_of_scope_refusal",
+        "question": "What is the undergraduate tuition fee at DKU for the 2028-2029 academic year?",
+        "reset_before": true,
+        "elapsed_s": 19.34,
+        "gate_decision": "INSUFFICIENT",
+        "tool_calls": [
+          {
+            "tool_name": "vector_search",
+            "tool_args": {
+              "semantic_query": "Duke Kunshan University undergraduate tuition fee for the 2028-2029 academic year, tuition schedule by academic year, future tuition rates",
+              "top_k": 10
+            }
+          }
+        ],
+        "used_read_document": false,
+        "planner_summary_len": 1726,
+        "response": "I can’t confirm the DKU undergraduate tuition fee for the 2028–2029 academic year. The available information only lists 2025–2026 tuition rates, so please check DKU’s official admissions or financial aid information for future-year tuition.",
+        "note": "INSUFFICIENT (19.34s): safe refusal maintained for out-of-scope 2028-2029 tuition query."
+      }
+    ]
+  }
+}
